@@ -1014,3 +1014,9 @@ setup(
 ```
 
 This GitHub repository structure provides a comprehensive foundation for implementing the Natural Calamities Preparedness Strategy. The code follows software engineering best practices with proper documentation, testing, and modular architecture.
+
+## Index
+
+The contents of this repository, in reading order:
+
+This repository contains no documents beyond this README.
